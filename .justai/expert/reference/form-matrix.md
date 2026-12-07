@@ -201,4 +201,4 @@ second line and starts with an answer. Looked at in Chrome at 390×844, 320×568
 ## Tests
 
 `fnode build`, then `frun test`: `tests/matrix.test.mjs` runs on the built package with
-React and a DOM (jsdom) from `.workspace`.
+React and a DOM (jsdom) from the workspace of the project, where `frun test` runs them.
